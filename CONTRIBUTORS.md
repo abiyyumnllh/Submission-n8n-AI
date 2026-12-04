@@ -30,11 +30,12 @@ Halaman ini mencatat seluruh peserta yang telah berhasil menyelesaikan tugas dan
 | 14 | Ghaisani Alaika Zahra | [@ghaisanialaika](https://github.com/ghaisanialaika) | [submissions/226412045_Ghaisani_Alaika_Zahra.md](submissions/226412045_Ghaisani_Alaika_Zahra.md) | Verified |
 | 15 | Bagas Julian Hadgani Suty Prakoso | [@bagasjuliannn](https://github.com/bagasjuliannn) | [submissions/240611054_Bagas_Julian_Hadgani_Suty_Prakoso.md](submissions/240611054_Bagas_Julian_Hadgani_Suty_Prakoso.md) | Verified |
 | 16 | Aditiya Hermawan | [@aditiyahermawan](https://github.com/aditiyahermawan) | [submissions/240631007_Aditiya_Hermawan.md](submissions/240631007_Aditiya_Hermawan.md) | Verified |
-| 17 | Shera Nurfarah Al Funissa | [@sheranurfarahalfunissa-sudo](https://github.com/sheranurfarahalfunissa-sudo) | [submissions/260611006_Shera_Nurfarah_Al_Funissa.md](submissions/260611006_Shera_Nurfarah_Al_Funissa.md) | Verified |
-| 18 | Syifa Nur Aini | [@cipaaycipuk](https://github.com/cipaaycipuk) | [submissions/260611011_Syifa_Nur_Aini.md](submissions/260611011_Syifa_Nur_Aini.md) | Verified |
-| 19 | Muhammad Fahmi Faturrahman | [@mfahmiftrrahman8](https://github.com/mfahmiftrrahman8) | [submissions/2607337_Muhammad_Fahmi_Faturrahman.md](submissions/2607337_Muhammad_Fahmi_Faturrahman.md) | Verified |
-| 20 | Nindy Faoziyah | [@nindyfaoziyah](https://github.com/nindyfaoziyah) | [submissions/4112755201240069_Nindy_Faoziyah.md](submissions/4112755201240069_Nindy_Faoziyah.md) | Verified |
-| 21 | Muhammad Ridho Darmawan | [@Rydhoff](https://github.com/Rydhoff) | [submissions/4112759201250006_Muhammad_Ridho_Darmawan.md](submissions/4112759201250006_Muhammad_Ridho_Darmawan.md) | Verified |
+| 17 | Athallah A | [@ardi1600](https://github.com/ardi1600) | [submissions/250651002_Athallah_A.md](submissions/250651002_Athallah_A.md) | Verified |
+| 18 | Shera Nurfarah Al Funissa | [@sheranurfarahalfunissa-sudo](https://github.com/sheranurfarahalfunissa-sudo) | [submissions/260611006_Shera_Nurfarah_Al_Funissa.md](submissions/260611006_Shera_Nurfarah_Al_Funissa.md) | Verified |
+| 19 | Syifa Nur Aini | [@cipaaycipuk](https://github.com/cipaaycipuk) | [submissions/260611011_Syifa_Nur_Aini.md](submissions/260611011_Syifa_Nur_Aini.md) | Verified |
+| 20 | Muhammad Fahmi Faturrahman | [@mfahmiftrrahman8](https://github.com/mfahmiftrrahman8) | [submissions/2607337_Muhammad_Fahmi_Faturrahman.md](submissions/2607337_Muhammad_Fahmi_Faturrahman.md) | Verified |
+| 21 | Nindy Faoziyah | [@nindyfaoziyah](https://github.com/nindyfaoziyah) | [submissions/4112755201240069_Nindy_Faoziyah.md](submissions/4112755201240069_Nindy_Faoziyah.md) | Verified |
+| 22 | Muhammad Ridho Darmawan | [@Rydhoff](https://github.com/Rydhoff) | [submissions/4112759201250006_Muhammad_Ridho_Darmawan.md](submissions/4112759201250006_Muhammad_Ridho_Darmawan.md) | Verified |
 
 ---
 
